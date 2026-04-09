@@ -1,0 +1,7 @@
+{
+  "name": "sSynapse",
+  "description": "Your Clinical Health Companion - A sophisticated health assessment and tracking app.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
